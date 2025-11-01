@@ -528,7 +528,7 @@ Need help? Here are your options:
 ---
 
 <div align="center">
-  <strong>Built with ❤️ by [Ajay]</strong>
+  <strong>Built with ❤️ by [Avinash]</strong>
   
   ⭐ Star this repo if you find it helpful!
   
